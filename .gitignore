@@ -1,0 +1,6 @@
+node_modules
+.next
+.env.local
+data
+whatsapp-bridge/sesion
+whatsapp-bridge/node_modules
